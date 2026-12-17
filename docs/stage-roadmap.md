@@ -1,11 +1,10 @@
 # RecipeCost Stage Roadmap
 
-Current stage: 55
+Current stage: 56
 Target stages: 62
 
 ## Upcoming Focus
 
-- Stage 55: Add sample data notes
 - Stage 56: Record dependency notes
 - Stage 57: Add contribution notes
 - Stage 58: Describe roadmap risks
